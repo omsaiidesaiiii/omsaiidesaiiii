@@ -36,7 +36,7 @@ During my internship at <b>Play Tech Company</b>, I replaced a paper-based deliv
 
 <br/>
 
-<img align="right" width="130" src="assets/hat.png" alt=""/>
+
 
 > [!CAUTION]
 > Code is never finished, it only gets better.
