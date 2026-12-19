@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 300" width="880" height="300" role="img" aria-label="Contribution graph, waiting for first run">
+<rect width="880" height="300" fill="#000"/><rect width="4" height="300" fill="#FF1A0D"/>
+<text x="440" y="146" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#fff">Contribution graph</text>
+<text x="440" y="174" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8A8A8A">Run the "Update contribution graph" workflow once and this fills in.</text>
+</svg>

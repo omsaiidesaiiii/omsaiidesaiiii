@@ -1,99 +1,67 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38B2AC,100:00C4CC&height=200&section=header&text=👋%20Hi%2C%20I'm%20Omsai%20Desai&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-</p>
+<img width="100%" src="assets/banner.png" alt="Omsai Desai, developer"/>
 
 <p align="center">
-  <b>🚀 Full Stack Developer | 🎨 UI/UX Enthusiast | 🧠 Lifelong Learner</b>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fomsaiidesaiiii&query=%24.public_repos&style=for-the-badge&label=REPOS&labelColor=FF1A0D&color=000000&logo=github&logoColor=white" alt="Public repos"/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fomsaiidesaiiii&query=%24.followers&style=for-the-badge&label=FOLLOWERS&labelColor=FF1A0D&color=000000&logo=github&logoColor=white" alt="Followers"/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fomsaiidesaiiii&query=%24.following&style=for-the-badge&label=FOLLOWING&labelColor=FF1A0D&color=000000&logo=github&logoColor=white" alt="Following"/>
 </p>
 
----
+<br/>
 
-## 💫 About Me
+<h4 align="center">Who Am I?</h4>
 
-I’m a **BCA student** passionate about creating **functional and aesthetic digital experiences**. I love coding, designing, and solving real-world problems while constantly exploring new technologies.
+<img align="left" width="330" src="assets/figure.png" alt=""/>
 
-- 🔭 I'm currently focused on **frontend and full-stack project development**.
-- 🌱 I'm deep-diving into the **JavaScript ecosystem (React, MongoDB)**.
-- 💬 Ask me about **UI/UX design** and **web development** best practices.
-- ⚡ My motto: **Design first, code later**.
+<p align="justify">
+I am a <b>Full Stack Developer</b> with a BCA degree, currently doing my <code>Master of Computer Applications</code> at <b>RV College of Engineering</b>, Bengaluru, while actively looking for internships and placements in the technology field. My journey is driven by continuous learning, practical experience and a strong commitment to building complete, working systems.
+</p>
 
----
+<p align="justify">
+Over time I have built solid experience across the <b>web development ecosystem</b>, with a strong passion for <code>Full-Stack Development</code>, where clean design meets solid logic. Alongside the frontend, I have expanded into backend and AI engineering, building secure applications with <code>NestJS</code>, <code>Next.js</code> and <code>MySQL</code>, and now exploring <code>Python</code> and <code>FastAPI</code>.
+</p>
 
-## 🌐 Connect With Me
+<p align="justify">
+During my internship at <b>Play Tech Company</b>, I replaced a paper-based delivery process with a web app that has <b>secure login and user roles</b>, from database design to the finished interface. That hands-on work strengthened my <b>problem-solving skills</b>, <b>technical versatility</b> and my ability to understand real business needs, while constantly pushing me to grow as a developer and professional.
+</p>
+
+<br clear="left"/>
+
+<p align="center">You can Click here</p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/omsai-desai-a924a6300"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://x.com/omsai-desai"><img src="https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white" alt="Twitter/X"/></a>
-  <a href="mailto:omsaidesai9@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://omsaidesai.me"><img src="https://img.shields.io/badge/PORTFOLIO-FF1A0D?style=for-the-badge&logo=googlechrome&logoColor=000000" alt="Portfolio"/></a>
+  <a href="https://linkedin.com/in/omsai-desai"><img src="https://img.shields.io/badge/LINKEDIN-FF1A0D?style=for-the-badge&logo=linkedin&logoColor=000000" alt="LinkedIn"/></a>
+  <a href="mailto:omsaidesai9@gmail.com"><img src="https://img.shields.io/badge/GMAIL-FF1A0D?style=for-the-badge&logo=gmail&logoColor=000000" alt="Gmail"/></a>
 </p>
 
----
+<br/>
 
-## 💻 Tech Stack
+<img align="right" width="130" src="assets/hat.png" alt=""/>
 
-### 🌐 **Frontend**
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) 
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) 
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) 
-![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white) 
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) 
+> [!CAUTION]
+> Code is never finished, it only gets better.
+>
+> What you see here is built with practice, curiosity, and persistence.
 
-### 🧠 **Backend & Databases**
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) 
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) 
-![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) 
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) 
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) 
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) 
-
-### ☁️ **Hosting & Tools**
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) 
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) 
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) 
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) 
-
-### 🛠️ **Design & Version Control**
-![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) 
-![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) 
-![Adobe Lightroom Classic](https://img.shields.io/badge/Adobe%20Lightroom%20Classic-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom%20Classic&logoColor=white) 
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) 
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) 
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-## 📈 GitHub Activity
+<br/>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=omsaiidesaiiii&theme=dark&hide_border=false&include_all_commits=false&count_private=false" height="160px"/>
-
-
+  <img width="440" src="assets/h-contributions.svg" alt="My contributions"/>
 </p>
 
+<img width="100%" src="assets/contributions.svg" alt="Contributions over the last 30 days"/>
 
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omsaiidesaiiii&theme=dark&hide_border=false&layout=compact" height="150px"/>
-</p>
-
----
-
-## ✍️ Random Developer Quote
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote"/>
-</p>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=omsaidesaii&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
-
----
-
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img width="400" src="assets/h-stack.svg" alt="My tech stack"/>
+      <br/>
+      <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,nestjs,prisma,mysql,mongodb,supabase,firebase,py,java,c,git,github,vercel,figma,postman,netlify&perline=6&theme=dark" alt="Tech stack icons"/>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/omsaidesaii/resuscan"><img width="100%" src="assets/card.svg" alt="resuscan"/></a>
+      <br/>
+      <img width="100%" src="https://streak-stats.demolab.com?user=omsaiidesaiiii&hide_border=true&background=000000&ring=FF1A0D&fire=FF1A0D&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF1A0D&sideLabels=FF1A0D&dates=8A8A8A&stroke=3A3A3A" alt="GitHub streak"/>
+    </td>
+  </tr>
+</table>
